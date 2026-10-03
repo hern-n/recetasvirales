@@ -1,0 +1,24 @@
+name: pagina_web_recetas
+description: >-
+  Recipe website with a multi-database backend. Supports Supabase, MongoDB, PostgreSQL (via postgres.js), and
+  SQLiteCloud. Built with Express 5 and serverless-ready for Vercel deployment.
+author: Hernan Olmeda
+version: 1.0.0
+technologies:
+  - Node.js
+  - Express
+  - Supabase
+  - MongoDB
+  - Mongoose
+  - PostgreSQL
+  - SQLiteCloud
+  - Google APIs
+  - Vercel
+repository: https://github.com/hern-n/recetasvirales.git
+license: ISC
+tags:
+  - web
+  - api
+  - database
+  - recipes
+lastModified: '2026-07-02T15:34:23.869Z'
