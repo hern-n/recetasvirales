@@ -155,7 +155,7 @@ export function createFooter() {
     legal.className = "footer-legal";
 
     const copy = document.createElement("p");
-    copy.innerHTML = "© 2025 <a href=\"#\">RecetasVirales</a>. Todos los derechos reservados.";
+    copy.innerHTML = `© ${new Date().getFullYear()} <a href="#">RecetasVirales</a>. Todos los derechos reservados.`;
     legal.appendChild(copy);
 
     const links = document.createElement("div");
